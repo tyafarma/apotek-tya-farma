@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Apotek Tya Farma</title>
+<meta name="claude:search" content="Situs profil Apotek Tya Farma: menampilkan logo apotek, arti lambangnya, visi dan misi, logo berputar seperti koin, foto depan, alamat, tautan Google Maps, dan kontak, foto, nama, dan jabatan karyawan, serta ucapan terima kasih kepada karyawan yang sudah berkontribusi. Pengunjung dapat mengetuk foto untuk melihat ukuran penuh. Ada ajakan konsultasi dan tautan WhatsApp; tidak ada penjualan di situs. Tampilan hijau daun dan emas pasir mengikuti warna logo. Company profile, pharmacy team page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16210a);--ink:light-dark(#1d2a0c,#f3efe4);--green:light-dark(#3f6608,#2c4807);--sand:light-dark(#e6c79f,#3b301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Alfa Slab One",Rockwell,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:20px;line-height:1.3;margin:0 0 6px}
+p{margin:0;max-width:60ch}img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid #d9a35f;outline-offset:3px}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px,calc(50vw - 620px))}
+header{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;align-items:center;justify-content:space-between;padding:6px max(5vw,16px,calc(50vw - 620px))}
+header b{white-space:nowrap}
+nav{display:flex;gap:clamp(12px,3vw,32px)}
+nav a{color:inherit;text-decoration:none;font-weight:600;line-height:48px}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(620px,calc(100vh - 60px))}
+.say{background:var(--green);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:20px;padding:48px clamp(20px,4vw,64px)}
+.say p{text-wrap:balance}.pilih{display:flex;gap:clamp(6px,.8vw,10px);width:100%;max-width:540px}
+.say a{flex:1 1 0;min-width:max-content;white-space:nowrap;text-align:center;font-size:clamp(14px,1.3vw,16px);line-height:24px;background:#e6c79f;color:#1d2a0c;font-weight:600;text-decoration:none;padding:11px 8px;border-radius:99px}.say a:hover{background:#fff}
+.mark{background:#fff;display:grid;place-items:center;padding:clamp(20px,4vw,56px)}
+#koin{all:unset;box-sizing:border-box;cursor:pointer;width:min(100%,460px);aspect-ratio:1;border-radius:50%;perspective:1400px}
+#koin:focus-visible{outline:3px solid #d9a35f;outline-offset:8px}
+.koin{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;animation:koin 5s cubic-bezier(.45,.05,.35,1) infinite}
+.diam .koin{animation-play-state:paused}
+.koin i,.koin b{position:absolute;inset:0;border-radius:50%}
+.koin i{background:#c39a63}
+.koin b{display:grid;place-items:center;background:#fff;border:7px solid #dcbc8d;backface-visibility:hidden}
+.koin b:nth-of-type(1){transform:translateZ(9px)}.koin b:nth-of-type(2){transform:rotateY(180deg) translateZ(9px)}
+.koin img{width:87%;transform:translate(1.2%,0)}
+@keyframes koin{0%{transform:rotateY(0)}65%,100%{transform:rotateY(360deg)}}
+#karyawan h2+p{margin-top:12px}nav a{white-space:nowrap;flex:none}
+#karyawan,#terima-kasih{text-align:center}#karyawan p,#terima-kasih p{margin-inline:auto}
+#terima-kasih{background:var(--green);color:#fff}#terima-kasih p{margin-top:12px;font-size:19px}#terima-kasih .tim span{border-color:#e6c79f}
+.tim{--n:3;--g:clamp(14px,3vw,44px);display:grid;gap:clamp(28px,3vw,44px);margin-top:36px}
+.tim ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(28px,3vw,44px) var(--g)}
+.tim li{width:calc((100% - (var(--n) - 1)*var(--g))/var(--n) - .1px)}
+.tim button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%}
+.tim button:focus-visible{outline:3px solid #d9a35f;outline-offset:4px}
+.tim span{display:block;background:#f4f5f8;border-radius:999px 999px 0 0;overflow:hidden;border:2px solid var(--sand);border-bottom:10px solid var(--green)}
+.tim img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .3s}.tim button:hover img{transform:scale(1.03)}
+.tim strong{display:block;margin-top:14px;line-height:1.3}.tim small,dialog small{font-size:15px}
+#apotek{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+#apotek img{border-radius:16px;width:100%}
+dd .peta{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:10px 20px 10px 16px;border-radius:99px;background:var(--green);color:#fff;font-weight:600;text-decoration:none}
+dl{margin:22px 0 0}dt{font-weight:600}dd{margin:0 0 16px}dd a:not(.peta){color:inherit;display:inline-block;padding:6px 0;text-underline-offset:4px}
+#ajakan{background:var(--green);color:#fff;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,56px)}
+#ajakan h2{font-size:clamp(23px,2.3vw,28px);line-height:1.2}#ajakan p{margin-top:14px}
+#ajakan a{display:inline-block;margin-top:18px;background:#e6c79f;color:#1d2a0c;font-weight:600;text-decoration:none;padding:10px 22px;border-radius:99px}
+#logo,#visi-misi,#apotek{background:var(--sand)}
+#visi-misi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,6vw,88px)}
+#visi-misi p{margin-top:18px;font-size:clamp(21px,2.3vw,27px);line-height:1.45}
+#visi-misi ul{list-style:none;margin:6px 0 0;padding:0}#visi-misi li{padding:14px 0;border-bottom:1px solid color-mix(in srgb,currentColor 30%,transparent)}#visi-misi li:last-child{border:0;padding-bottom:0}
+.arti{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:32px}
+footer{background:var(--green);color:#fff}footer p+p{margin-top:4px}
+dialog{border:0;padding:0;width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);background:var(--bg);color:var(--ink);border-radius:16px}
+dialog::backdrop{background:#101807cc}
+dialog img{width:100%;height:min(66dvh,600px);object-fit:contain;background:#f8fafc}
+dialog div{padding:14px 20px}dialog strong{display:block}
+dialog nav{padding:0 20px 18px;gap:10px}
+dialog nav button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:var(--green);color:#fff;cursor:pointer}
+#tutup{margin-left:auto;background:var(--sand);color:var(--ink)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.mark{order:-1;padding:20px}#koin{width:min(76vw,320px)}.say{padding:36px max(5vw,16px) 40px}}
+@media(max-width:760px){#ajakan{grid-template-columns:minmax(0,1fr)}header>b{display:none}}
+@media(max-width:640px){.say a{padding-inline:6px;flex:1 1 auto}header nav a:first-child{display:none}#visi-misi,#apotek{grid-template-columns:minmax(0,1fr)}header b{display:none}header nav{width:100%;font-size:15px;justify-content:space-between;gap:18px;overflow-x:auto;scrollbar-width:none}.tim{--n:2}.arti{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:350px){.say a{font-size:13px;padding-inline:3px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><b>Apotek Tya Farma</b><nav aria-label="Menu utama"><a href="#beranda">Beranda</a><a href="#visi-misi">Visi misi</a><a href="#apotek">Apotek</a><a href="#karyawan">Karyawan</a><a href="#terima-kasih">Terima kasih</a><a href="#logo">Arti logo</a></nav></header>
+<main>
+<section class="hero" id="beranda">
+<div class="say"><h1>Apotek Tya Farma</h1><div class="pilih"><a href="#visi-misi">Visi misi</a><a href="#apotek">Apotek</a><a href="#karyawan">Karyawan</a><a href="#terima-kasih">Terima kasih</a></div><p>Berdiri sejak 2024. Kenali apotek kami dan orang-orang yang bekerja di dalamnya.</p></div>
+<div class="mark"><button id="koin" aria-label="Hentikan atau putar logo" title="Ketuk untuk berhenti atau berputar"><span class="koin"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b><img src="img/logo.png" alt="Logo Tya Farma: ular hijau melilit cawan, dikelilingi lingkaran hijau dan emas, bertuliskan Estd 2024" width="1110" height="1083"></b><b><img src="img/logo.png" alt="" width="1110" height="1083"></b></span></button></div>
+</section>
+<section class="band" id="visi-misi">
+<div><h2>Visi</h2><p>Menjadi destinasi utama solusi kesehatan menyeluruh yang mendukung masyarakat hidup lebih sehat, aktif, dan bahagia.</p></div>
+<div><h2>Misi</h2><ul>
+<li>Menyediakan pilihan lengkap obat-obatan, suplemen nutrisi, herbal terstandar, dan produk perawatan diri berkualitas.</li>
+<li>Mengedukasi masyarakat mengenai pentingnya pencegahan penyakit dan gaya hidup sehat.</li>
+<li>Memberikan rekomendasi produk yang dipersonalisasi sesuai kebutuhan nutrisi dan kondisi kesehatan masing-masing individu.</li>
+</ul></div>
+</section>
+<section class="band" id="ajakan">
+<div><h2>Cuaca lagi tidak menentu, jangan tunggu sakit baru cari vitamin!</h2><p>Yuk, lengkapi kebutuhan imun keluarga Anda di Apotek Tya Farma. Obat dijamin asli, konsultasi gratis langsung dengan apoteker.</p></div>
+<div><h2>Lagi kurang enak badan tapi malas keluar rumah?</h2><p>Tenang, tinggal chat WhatsApp kami, obat langsung meluncur ke depan pintu Anda! Cepat, aman, dan tepercaya.</p><a href="https://wa.me/628567898700">Chat 0856 789 8700</a></div>
+<div><h2>Jangan asal minum obat!</h2><p>Di Apotek Tya Farma, setiap pertanyaan Anda seputar aturan pakai dan efek samping akan dijawab tuntas oleh tenaga profesional kami.</p></div>
+</section>
+<section class="band" id="apotek">
+<img src="img/depan-apotek.jpg" alt="Tampak depan Apotek Tya Farma: papan nama di atas pintu, meja layanan berlogo, dan etalase obat" width="1500" height="1625">
+<div><h2>Kunjungi apotek kami</h2><dl>
+<dt>Alamat</dt><dd>Jalan Sultan Syahrir RT 02 RW 01, Kelurahan Keturen, Kecamatan Tegal Selatan, Kota Tegal, Jawa Tengah 52134<br><a class="peta" href="https://maps.app.goo.gl/e5X8JxnJinU7oJVp7"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7zm0 4.500a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5z"/></svg>Buka di Google Maps</a></dd>
+<dt>Praktik apoteker</dt><dd>Senin–Sabtu, 16.00–21.00 WIB</dd>
+<dt>WhatsApp</dt><dd><a href="https://wa.me/628567898700">0856 789 8700</a></dd>
+<dt>Instagram</dt><dd><a href="https://www.instagram.com/tyafarma.id">tyafarma.id</a></dd>
+<dt>Nomor SIA</dt><dd>91201096015350001</dd>
+</dl></div>
+</section>
+<section class="band" id="karyawan"><h2>Karyawan kami</h2><p>Ketuk foto untuk melihat ukuran penuh.</p><div class="tim" id="tim"><ul></ul><ul></ul><ul></ul></div></section>
+<section class="band" id="terima-kasih"><h2>Terima kasih</h2><p>Kepada karyawan yang sudah berkontribusi pada Apotek Tya Farma.</p><div class="tim"><ul></ul></div></section>
+<section class="band" id="logo"><h2>Arti di balik logo</h2>
+<div class="arti">
+<div><h3>Ular dan cawan</h3><p>Cawan Higieia, dewi kesehatan Yunani, adalah lambang farmasi yang dikenal di seluruh dunia.</p></div>
+<div><h3>Daun</h3><p>Tiga helai daun di atas cawan mengingatkan pada tumbuhan, salah satu sumber obat paling tua.</p></div>
+<div><h3>Hijau dan emas</h3><p>Dua lingkaran yang saling melingkupi membingkai nama Tya Farma dan tahun berdirinya, 2024.</p></div>
+</div></section>
+</main>
+<footer class="band" style="padding-block:32px"><p><b>Apotek Tya Farma</b></p><p>Situs ini hanya menampilkan profil apotek. Untuk pemesanan, hubungi WhatsApp kami atau datang langsung ke apotek.</p></footer>
+<dialog id="foto" aria-label="Foto karyawan"><img alt=""><div><strong></strong><small></small></div><nav aria-label="Pilih foto"><button id="sebelum">Sebelumnya</button><button id="sesudah">Berikutnya</button><button id="tutup">Tutup</button></nav></dialog>
+<script>
+{
+// UBAH DI SINI: nama, jabatan, dan baris (1 = paling atas, 4 = bagian Terima kasih) setiap karyawan.
+const karyawan=[
+  {baris:1,foto:'karyawan-5',nama:'apt. Tya Muldiyana, M.Farm.',jabatan:'Apoteker'},
+  {baris:1,foto:'karyawan-4',nama:'Dwi Ardiana Putri, A.Md.Farm.',jabatan:'TVF'},
+  {baris:2,foto:'karyawan-1',nama:'Nadia Apriliatun, A.Md.Farm.',jabatan:'ATVF'},
+  {baris:2,foto:'karyawan-2',nama:'Rafi Ainur Hidayat',jabatan:'ATVF'},
+  {baris:2,foto:'karyawan-3',nama:'Marsya Adelia Hantoro',jabatan:'ATVF'},
+  {baris:3,foto:'karyawan-6',nama:'Nur Atman, S.Kom.',jabatan:'Team Support'},
+  {baris:4,foto:'karyawan-7',nama:'Hani Miftahul Janah, A.Md.Farm.',jabatan:''},
+  {baris:4,foto:'karyawan-8',nama:'Alya Nur Ramadhani, A.Md.Farm.',jabatan:''},
+  {baris:4,foto:'karyawan-9',nama:'Najwa Nabila, A.Md.Farm.',jabatan:''},
+];
+const $=s=>document.querySelector(s),d=$('#foto');
+$('#koin').onclick=e=>e.currentTarget.classList.toggle('diam');
+document.querySelectorAll('.koin i').forEach((l,i)=>l.style.transform=`translateZ(${(i-4)*2}px)`);
+const nama=k=>k.nama||'Nama belum diisi',jab=k=>k.jabatan||(k.baris===4?'':'Jabatan belum diisi');
+let kini=0;
+const isi=i=>{kini=(i+karyawan.length)%karyawan.length;const k=karyawan[kini],g=d.querySelector('img');
+  g.src=`img/${k.foto}-penuh.jpg`;g.alt=k.nama?`Foto ${k.nama}`:`Foto karyawan ${kini+1}`;
+  d.querySelector('strong').textContent=nama(k);d.querySelector('small').textContent=jab(k)};
+karyawan.forEach((k,i)=>{
+  const li=document.createElement('li'),b=document.createElement('button'),s=document.createElement('span'),g=new Image(),n=document.createElement('strong'),j=document.createElement('small');
+  g.src=`img/${k.foto}.jpg`;g.alt=k.nama?`Foto ${k.nama}`:`Foto karyawan ${i+1}`;n.textContent=nama(k);j.textContent=jab(k);
+  s.append(g);b.append(s,n,j);b.onclick=()=>{isi(i);d.showModal()};li.append(b);document.querySelectorAll('.tim ul')[k.baris-1].append(li)});
+$('#sebelum').onclick=()=>isi(kini-1);$('#sesudah').onclick=()=>isi(kini+1);$('#tutup').onclick=()=>d.close();
+d.onclick=e=>{if(e.target===d)d.close()};
+d.onkeydown=e=>{if(e.key==='ArrowLeft')isi(kini-1);if(e.key==='ArrowRight')isi(kini+1)};
+}
+</script></body></html>
